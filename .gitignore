@@ -1,0 +1,10 @@
+results/
+*.log
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.parquet
+*.csv
+*.zip
+CARE_To_Compare*

@@ -1,0 +1,10 @@
+anemocore-0.1.0.dist-info/INSTALLER,sha256=zuuue4knoyJ-UwPPXg8fezS7VCrXJQrAP7zeNuwvFQg,4
+anemocore-0.1.0.dist-info/METADATA,sha256=aQv7nCW6m35JnDkpWrNUA8t9vbVjD-OY80NxZkpB_DU,6921
+anemocore-0.1.0.dist-info/RECORD,,
+anemocore-0.1.0.dist-info/REQUESTED,sha256=47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU,0
+anemocore-0.1.0.dist-info/WHEEL,sha256=JmUDUw4FCdM9d-ZJpkd3M4HXaagjU-jp2ifGjpIidGI,105
+anemocore-0.1.0.dist-info/direct_url.json,sha256=pR1-Ld5uUBKJuOXPdCjKs3Kie7tzc4PrQR8xYuABX2k,319
+anemocore-0.1.0.dist-info/sboms/anemocore-py.cyclonedx.json,sha256=m0_FvmYZqevDv8CRjZ3MQbaGUylNMyG-TCR3VDG-pUI,116160
+anemocore/__init__.py,sha256=kjTLooX8DQVEFqCkharz70wduznD3NL8ExNeHRa6YE8,119
+anemocore/__pycache__/__init__.cpython-312.pyc,,
+anemocore/anemocore.abi3.so,sha256=wneP6fX0SqeAisGTkEL4XsAzVBkGbVlBswcw3-3NW6o,500256
